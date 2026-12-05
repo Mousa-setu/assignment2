@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="css/Styles.css">
+</head>
+<body class="body">
+    <header>
+  <div class="navigation">
+    <nav class="nav1">
+      <ul>
+        <li class="li1"><a href="index.html">MAJ.</a></li>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">about me</a></li>
+        <li><a href="hobbies.html">my hobbies</a></li>
+        <li><a href="goals.html">my goals</a></li>
+        <li><a href="image-cards.html">My images</a></li>
+        <li><a href="education.html">education</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+  </nav>
+  </div>
+    </header>
+    <main>
+        <section id="form">
+        <div>
+            <h2>Contact me</h2>
+        </div>
+        <form action="process.html" method="get" id="booking">
+        <div class="form-row">
+              <label for="contactname">Name: </label>
+              <input type="text" name="contactname" id="contactname" required>
+        </div>
+        <div class="form-row">
+              <label for="contactname">Email: </label>
+              <input type="email" name="email" id="email" required>
+        </div>
+            <div class="form-row">
+                    <label>Age</label>
+                    <input class="age" type="number" min=17 max=80 required>
+            </div>
+        <p class="p5">do you wish for me to contact you?</p>
+        <div class="form-row">
+              <label>
+              <input type="radio" name="yesorno" value="Yes" required>Yes
+              <br>
+              <input type="radio" name="yesorno" value="no" required>no
+              </label>
+        </div>
+        <p class="p5">If yes please select or type a date to contact you.</p>
+        <div class="form-row">
+            <input type="date">
+        </div>
+        <p class="p5">If for some reason we cannot contact you in the specified date please select what time is the best to contact you</p>
+        <div class="form-row">
+            <select>
+                <option value="morning">Morning</option>
+                <option value="evening">Evening</option>
+                <option value="afternoon">Afternoon</option>
+            </select>
+        </div>
+        <p class="p5">please tell us about the query</p>
+            <div class="form-row">
+              <textarea require></textarea>
+            </div>
+            <div class="form-row">
+              <input type="submit">
+              <input type="reset">
+            </div>
+        </form>
+        </section>
+    </main>
+</body>
